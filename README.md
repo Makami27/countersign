@@ -226,7 +226,7 @@ no comments (lint-enforced — names carry the meaning). Node's built-in test ru
 relayer). Model: Groq `openai/gpt-oss-120b`, Gemini as fallback — and when neither answers, that is
 `UNKNOWN`, which blocks payment rather than allowing it. Postgres (Neon) in production, SQLite
 locally, both as an index over Walrus. Telegram via grammY, Discord on the same chat layer. Web app
-is hand-written TypeScript, no framework. Deployed on Render.
+is hand-written TypeScript, no framework. Deployed on Render
 
 ## Repository map
 
